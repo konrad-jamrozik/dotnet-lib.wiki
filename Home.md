@@ -12,6 +12,7 @@ Following classes require invariant checking upon instance creation:
 Wikitools.AzureDevOps.WikiPageStats.DayStat
 Wikitools.Lib.Primitives.DaySpan
 Wikitools.AzureDevOps.ValidWikiPagesStats
+Wikitools.Lib.Git.GitLogCommit.Numstat
 ```
 
 I elaborate on this problem here:
