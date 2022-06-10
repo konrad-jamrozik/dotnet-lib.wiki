@@ -18,7 +18,7 @@ I elaborate on this problem here:
 https://github.com/dotnet/csharplang/issues/4453#issuecomment-782807066  
 However, based on https://christianfindlay.com/2021/04/28/change-behavior-of-record-constructor/  
 I applied a workaround in `DaySpan` and `WikiPageStats.DayStat`, by still using `record` but abandoning primary constructor.
-## 
+
 See also:  
 https://stackoverflow.com/questions/64309291/how-do-i-define-additional-initialization-logic-for-the-positional-record  
 https://stackoverflow.com/questions/69283960/is-it-possible-to-create-a-c-sharp-record-with-a-private-constructor
