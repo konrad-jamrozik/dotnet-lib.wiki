@@ -1,6 +1,6 @@
 # Notes on language limitations
 
-## Record constructors do not allow enforcing constraints.
+## Record constructors do not allow enforcing constraints
 
 The problem:  
 How to guarantee that one cannot obtain an instance of given immutable `record Foo`, without checking for its invariants?
